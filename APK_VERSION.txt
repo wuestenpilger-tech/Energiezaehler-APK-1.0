@@ -1,0 +1,7 @@
+Energiezähler
+APK 1.0.0 – GitHub-Testbuild
+Vorbereitet am 21.07.2026
+
+Korrekturstand 21.07.2026:
+- fehlerhafte Verweise auf nicht enthaltene android-file-bridge.js und wegbegleiter-nav.js entfernt
+- APK-/GitHub-Struktur erneut geprüft

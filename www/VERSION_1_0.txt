@@ -1,0 +1,7 @@
+ENERGIEZÄHLER – EIGENSTÄNDIGE PWA – VERSION 1.0
+
+Aus dem Wegbegleiter-Kern ausgegliedert.
+Enthalten: Strom- und Heizungszähler, Zählerstände, Statistik, Kosten, Zielwerte, Jahresabschluss, Druck, JSON- und CSV-Export sowie JSON-Import.
+Die bisherigen localStorage-Schlüssel ez_zaehler, ez_readings, ez_archiv und ez_zielwerte bleiben erhalten.
+
+Korrekturstand 21.07.2026: fehlende Skriptverweise bereinigt; APK-fertig.
